@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm wa 👋
 
-<!--
-**ziwa856-cmyk/ziwa856-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎬 喜欢视频创作，正在用 AI 工具做婚礼视频片头和配色实验
+🎧 旋律上头的歌会单曲循环，最近在听 ThaiMay《You are so cool》
+🎮 玩过 ATRI、ISLAND 这类视觉小说，喜欢和时间、瞬间有关的故事
+🤖 正在探索 AI 个人助理的各种玩法，包括给它装技能
 
-Here are some ideas to get you started:
+## 最近在做
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 仿韩剧片头风格的婚礼视频片头：原版动画 + 中式婚礼配色
+- 收集和测试实用的 AI agent 技能（SKILL.md）
+- 每日亚洲新闻简报整理
+
+## 兴趣
+
+视频剪辑与调色 · 音乐 · 视觉小说 · AI 工具
+
+---
+
+> 思考只存在于刹那之中，但瞬间连起来就是陪伴。
